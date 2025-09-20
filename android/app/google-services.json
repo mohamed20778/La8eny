@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "368769031726",
+    "project_id": "la8eny-40a4a",
+    "storage_bucket": "la8eny-40a4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368769031726:android:66e9ddc2ca7f5fc77ac9bf",
+        "android_client_info": {
+          "package_name": "com.example.la8eny"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjybLNrJQKpFXtFiIJCFyaBMMt16zqjSc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
